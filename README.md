@@ -68,34 +68,25 @@ To upload
 3. Record the observations.
 
 # Program
-    const int potPin = A0;
-    const int ledPin = 9;
-    
-    int potValue = 0;
-    int brightness = 0;
-    
-    void setup(){
-      pinMode(ledPin, OUTPUT);
-    }
-    
-    void loop(){
-      // Read potentiometer value (0 to 1023)
-      potValue = analogRead(potPin);
-    
-      // Convert to LED brightness (0 to 255)
-      brightness = map(potValue, 0, 1023, 0, 255);
-    
-      // Control LED brightness
-      analogWrite(ledPin, brightness);
-    
-      delay(10);
-    }
+```
+   int potpin = A0;
+int ledpin = 9;
+int potvalue = 0;
+int brightness = 0;
+void setup() {
+  pinMode(ledpin, OUTPUT);}
+void loop() {
+  potvalue = analogRead(potpin);
+  brightness = map(potvalue, 0, 1023, 0, 255);
+  analogWrite(ledpin, brightness);
+}
 
-
-
+```
 # Observation
-<img width="560" height="590" alt="image" src="https://github.com/user-attachments/assets/2c6d3eb0-d782-4833-be9d-e9d6fce1ae24" />
-<img width="552" height="734" alt="image" src="https://github.com/user-attachments/assets/16012272-c6ea-46d4-9b17-9cf4b4dd5022" />
+<img width="953" height="582" alt="image" src="https://github.com/user-attachments/assets/16338ef8-d31f-415a-a3ad-63e4de9c4531" />
+
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-09 at 2 28 07 PM" src="https://github.com/user-attachments/assets/5b1fa886-d730-4fc2-9110-ece812324415" />
+
 
 
 # Result
